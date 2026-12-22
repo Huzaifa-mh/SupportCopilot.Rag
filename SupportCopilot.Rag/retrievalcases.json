@@ -185,5 +185,35 @@
     "question": "How long will a replacement take to arrive if my item was damaged?",
     "expectedClauses": [],
     "expectedVerdict": "Unknown"
+  },
+  {
+    "question": "Can I return my laptop after 20 days?",
+    "expectedClauses": [ 2 ],
+    "expectedVerdict": "NotAllowed"
+  },
+  {
+    "question": "Can I return a backpack after 25 days?",
+    "expectedClauses": [ 1 ],
+    "expectedVerdict": "Allowed"
+  },
+  {
+    "question": "My package hasn't had a tracking update for 5 days, can I get a refund?",
+    "expectedClauses": [ 10 ],
+    "expectedVerdict": "NotAllowed"
+  },
+  {
+    "question": "My mug arrived broken yesterday and I took a photo, can I get a replacement?",
+    "expectedClauses": [ 3 ],
+    "expectedVerdict": "Allowed"
+  },
+  {
+    "question": "Who pays for return shipping if my item arrived damaged?",
+    "expectedClauses": [],
+    "expectedVerdict": "Unknown"
+  },
+  {
+    "question": "Can I exchange my headphones for a different model?",
+    "expectedClauses": [],
+    "expectedVerdict": "Unknown"
   }
 ]

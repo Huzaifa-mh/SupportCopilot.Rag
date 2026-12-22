@@ -1,78 +1,189 @@
 [
   {
     "question": "My phone showed up with a cracked screen, can I send it back?",
-    "expectedClauses": [ 2, 3 ]
+    "expectedClauses": [ 2, 3 ],
+    "expectedVerdict": "Information"
   },
   {
     "question": "I bought a jacket and it doesn't fit, can I swap it for a bigger one?",
-    "expectedClauses": [ 6 ]
+    "expectedClauses": [ 6 ],
+    "expectedVerdict": "Information"
   },
   {
     "question": "How many days do I have to send something back?",
-    "expectedClauses": [ 1, 2 ]
+    "expectedClauses": [ 1, 2 ],
+    "expectedVerdict": "Information"
   },
   {
     "question": "When will the money land in my account after you approve my return?",
-    "expectedClauses": [ 4 ]
+    "expectedClauses": [ 4 ],
+    "expectedVerdict": "Information"
   },
   {
     "question": "I want a refund of 350 dollars, who has to sign off on it?",
-    "expectedClauses": [ 5 ]
+    "expectedClauses": [ 5 ],
+    "expectedVerdict": "Information"
   },
   {
     "question": "My parcel came two weeks later than you promised, do I get anything?",
-    "expectedClauses": [ 7 ]
+    "expectedClauses": [ 7 ],
+    "expectedVerdict": "Allowed"
   },
   {
     "question": "Can I return a gift card I got by mistake?",
-    "expectedClauses": [ 8 ]
+    "expectedClauses": [ 8 ],
+    "expectedVerdict": "NotAllowed"
   },
   {
     "question": "You sent me a blue mug but I ordered a red one, what happens now?",
-    "expectedClauses": [ 9 ]
+    "expectedClauses": [ 9 ],
+    "expectedVerdict": "Information"
   },
   {
     "question": "Tracking hasn't moved in three weeks, where is my order?",
-    "expectedClauses": [ 10 ]
+    "expectedClauses": [ 10 ],
+    "expectedVerdict": "Allowed"
   },
   {
     "question": "The box was crushed and the blender inside is broken, what do I do?",
-    "expectedClauses": [ 3 ]
+    "expectedClauses": [ 3 ],
+    "expectedVerdict": "Information"
   },
   {
     "question": "Can I return fresh food that I didn't like?",
-    "expectedClauses": [ 8 ]
+    "expectedClauses": [ 8 ],
+    "expectedVerdict": "NotAllowed"
   },
   {
     "question": "I opened my new headphones last week and want to return them",
-    "expectedClauses": [ 2 ]
+    "expectedClauses": [ 2 ],
+    "expectedVerdict": "Information"
   },
   {
     "question": "Do I get my shipping fee back if delivery is late?",
-    "expectedClauses": [ 7 ]
+    "expectedClauses": [ 7 ],
+    "expectedVerdict": "Information"
   },
   {
     "question": "Will I be refunded to my credit card or as store credit?",
-    "expectedClauses": [ 4 ]
+    "expectedClauses": [ 4 ],
+    "expectedVerdict": "Information"
   },
   {
+    "question": "mera order damaged aya hai, refund milega?",
+    "expectedClauses": [ 3 ],
+    "expectedVerdict": "Information"
+  },
+  {
+    "question": "I recieved my parcel broken, can u replace it or refund me?",
+    "expectedClauses": [ 3 ],
+    "expectedVerdict": "Information"
+  },
+  {
+    "question": "is this item returnable?",
+    "expectedClauses": [ 1, 2, 8 ],
+    "expectedVerdict": "Information"
+  },
+  {
+    "question": "What if I don't like the product after opening the package?",
+    "expectedClauses": [ 1, 2 ],
+    "expectedVerdict": "Information"
+  },
+  {
+    "question": "Can I return an item I bought on sale?",
+    "expectedClauses": [ 1, 8 ],
+    "expectedVerdict": "Information"
+  },
+  {
+    "question": "mera order abhi tak nahi aya, tracking bhi update nahi ho rahi",
+    "expectedClauses": [ 10 ],
+    "expectedVerdict": "Information"
+  },
+  {
+    "question": "If I miss the return deadline by one day, can you still accept it?",
+    "expectedClauses": [ 1, 2 ],
+    "expectedVerdict": "NotAllowed"
+  },
+
+  {
+    "question": "Can I return a jacket after 60 days?",
+    "expectedClauses": [ 1 ],
+    "expectedVerdict": "NotAllowed"
+  },
+  {
+    "question": "Can I return my new headphones after 3 weeks?",
+    "expectedClauses": [ 2 ],
+    "expectedVerdict": "NotAllowed"
+  },
+  {
+    "question": "My item arrived damaged 10 days ago, can I still get a refund?",
+    "expectedClauses": [ 3 ],
+    "expectedVerdict": "NotAllowed"
+  },
+  {
+    "question": "My blender arrived broken 3 days ago and I have a photo, can I get a refund?",
+    "expectedClauses": [ 3 ],
+    "expectedVerdict": "Allowed"
+  },
+  {
+    "question": "Can I return a pair of shoes after 20 days?",
+    "expectedClauses": [ 1 ],
+    "expectedVerdict": "Allowed"
+  },
+  {
+    "question": "Can I return my headphones after 10 days?",
+    "expectedClauses": [ 2 ],
+    "expectedVerdict": "Allowed"
+  },
+
+  {
     "question": "Do you price match competitors?",
-    "expectedClauses": []
+    "expectedClauses": [],
+    "expectedVerdict": "Unknown"
   },
   {
     "question": "What are your store opening hours?",
-    "expectedClauses": []
+    "expectedClauses": [],
+    "expectedVerdict": "Unknown"
   },
   {
     "question": "Can I change the delivery address after ordering?",
-    "expectedClauses": []
+    "expectedClauses": [],
+    "expectedVerdict": "Unknown"
   },
   {
     "question": "Do you ship internationally?",
-    "expectedClauses": []
+    "expectedClauses": [],
+    "expectedVerdict": "Unknown"
   },
   {
     "question": "How do I create an account?",
-    "expectedClauses": []
+    "expectedClauses": [],
+    "expectedVerdict": "Unknown"
+  },
+  {
+    "question": "Do you offer store credit instead of a refund?",
+    "expectedClauses": [],
+    "expectedVerdict": "Unknown"
+  },
+  {
+    "question": "Can I return something without a receipt?",
+    "expectedClauses": [],
+    "expectedVerdict": "Unknown"
+  },
+  {
+    "question": "Do I have to pay return shipping if I just changed my mind?",
+    "expectedClauses": [],
+    "expectedVerdict": "Unknown"
+  },
+  {
+    "question": "Can I get a refund on a pre-order?",
+    "expectedClauses": [],
+    "expectedVerdict": "Unknown"
+  },
+  {
+    "question": "How long will a replacement take to arrive if my item was damaged?",
+    "expectedClauses": [],
+    "expectedVerdict": "Unknown"
   }
 ]

@@ -1,0 +1,78 @@
+[
+  {
+    "question": "My phone showed up with a cracked screen, can I send it back?",
+    "expectedClauses": [ 2, 3 ]
+  },
+  {
+    "question": "I bought a jacket and it doesn't fit, can I swap it for a bigger one?",
+    "expectedClauses": [ 6 ]
+  },
+  {
+    "question": "How many days do I have to send something back?",
+    "expectedClauses": [ 1, 2 ]
+  },
+  {
+    "question": "When will the money land in my account after you approve my return?",
+    "expectedClauses": [ 4 ]
+  },
+  {
+    "question": "I want a refund of 350 dollars, who has to sign off on it?",
+    "expectedClauses": [ 5 ]
+  },
+  {
+    "question": "My parcel came two weeks later than you promised, do I get anything?",
+    "expectedClauses": [ 7 ]
+  },
+  {
+    "question": "Can I return a gift card I got by mistake?",
+    "expectedClauses": [ 8 ]
+  },
+  {
+    "question": "You sent me a blue mug but I ordered a red one, what happens now?",
+    "expectedClauses": [ 9 ]
+  },
+  {
+    "question": "Tracking hasn't moved in three weeks, where is my order?",
+    "expectedClauses": [ 10 ]
+  },
+  {
+    "question": "The box was crushed and the blender inside is broken, what do I do?",
+    "expectedClauses": [ 3 ]
+  },
+  {
+    "question": "Can I return fresh food that I didn't like?",
+    "expectedClauses": [ 8 ]
+  },
+  {
+    "question": "I opened my new headphones last week and want to return them",
+    "expectedClauses": [ 2 ]
+  },
+  {
+    "question": "Do I get my shipping fee back if delivery is late?",
+    "expectedClauses": [ 7 ]
+  },
+  {
+    "question": "Will I be refunded to my credit card or as store credit?",
+    "expectedClauses": [ 4 ]
+  },
+  {
+    "question": "Do you price match competitors?",
+    "expectedClauses": []
+  },
+  {
+    "question": "What are your store opening hours?",
+    "expectedClauses": []
+  },
+  {
+    "question": "Can I change the delivery address after ordering?",
+    "expectedClauses": []
+  },
+  {
+    "question": "Do you ship internationally?",
+    "expectedClauses": []
+  },
+  {
+    "question": "How do I create an account?",
+    "expectedClauses": []
+  }
+]

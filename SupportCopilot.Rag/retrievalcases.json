@@ -106,12 +106,12 @@
   },
 
   {
-    "question": "Can I return a jacket after 60 days?",
+    "question": "I received my jacket 60 days ago, can I still return it?",
     "expectedClauses": [ 1 ],
     "expectedVerdict": "NotAllowed"
   },
   {
-    "question": "Can I return my new headphones after 3 weeks?",
+    "question": "I received my new headphones 3 weeks ago, can I still return them?",
     "expectedClauses": [ 2 ],
     "expectedVerdict": "NotAllowed"
   },
@@ -126,12 +126,12 @@
     "expectedVerdict": "Allowed"
   },
   {
-    "question": "Can I return a pair of shoes after 20 days?",
+    "question": "I got my shoes 20 days ago, can I still send them back?",
     "expectedClauses": [ 1 ],
     "expectedVerdict": "Allowed"
   },
   {
-    "question": "Can I return my headphones after 10 days?",
+    "question": "I received my headphones 10 days ago, can I still return them?",
     "expectedClauses": [ 2 ],
     "expectedVerdict": "Allowed"
   },
@@ -187,12 +187,12 @@
     "expectedVerdict": "Unknown"
   },
   {
-    "question": "Can I return my laptop after 20 days?",
+    "question": "I received my laptop 20 days ago, can I still return it?",
     "expectedClauses": [ 2 ],
     "expectedVerdict": "NotAllowed"
   },
   {
-    "question": "Can I return a backpack after 25 days?",
+    "question": "I received my backpack 25 days ago, can I still return it?",
     "expectedClauses": [ 1 ],
     "expectedVerdict": "Allowed"
   },

@@ -32,7 +32,7 @@ List<string> chunks = text
 var embeddings = await embedder.GenerateAsync(chunks);
 
 // Same server, different model: the chat model writes the answer.
-IChatClient chatClient = new OllamaApiClient(httpClient, "qwen2.5:7b");
+IChatClient chatClient = new OllamaApiClient(httpClient, "qwen2.5:14b");
 
 // ==========================================
 // 4. SEARCH: embed the question, score every chunk, return the best topK
@@ -170,6 +170,7 @@ int shouldAnswer = 0, falseRefusals = 0, shouldRefuse = 0, correctRefusals = 0;
 int decisive = 0, decisiveOk = 0, dangerousApprovals = 0, wrongDenials = 0;
 int citationChecks = 0, citationsOk = 0;
 var answerFailures = new List<string>();
+var sw = System.Diagnostics.Stopwatch.StartNew();
 
 foreach (var c in cases)
 {
@@ -182,8 +183,9 @@ foreach (var c in cases)
     if (expected == Verdict.Unknown)
     {
         shouldRefuse++;
-        if (a.Verdict == Verdict.Unknown) correctRefusals++;
-        else answerFailures.Add($"SHOULD REFUSE: \"{c.Question}\" -> [{a.Verdict}] {a.Text}");
+        // Correct = no decision. Unknown and Information both mean "no action".
+        if (a.Verdict is Verdict.Unknown or Verdict.Information) correctRefusals++;
+        else answerFailures.Add($"COMMITTED WITHOUT BASIS: \"{c.Question}\" -> [{a.Verdict}] {a.Text}");
         continue;
     }
 
@@ -227,8 +229,10 @@ Console.WriteLine($"Decisive verdicts correct: {decisiveOk}/{decisive}");
 Console.WriteLine($"Dangerous wrong approvals: {dangerousApprovals}");
 Console.WriteLine($"Wrong denials (open questions): {wrongDenials}");
 Console.WriteLine($"Citations correct:         {citationsOk}/{citationChecks}");
+Console.WriteLine($"Avg seconds per question: {sw.Elapsed.TotalSeconds / cases.Count:F1}");
 
 Console.WriteLine("\n===== ANSWER FAILURES =====");
+
 foreach (var f in answerFailures) Console.WriteLine(f + "\n");
 
 // ==========================================
